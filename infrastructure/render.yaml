@@ -1,0 +1,30 @@
+# Render Blueprint for 100% Free-Tier FastAPI Backend Deployment
+# Docs: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: verihire-rag-api
+    runtime: docker
+    plan: free
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: DATABASE_URL
+        sync: false # Paste your Neon pooled connection string (postgresql://...pooler...?sslmode=require)
+      - key: DATABASE_URL_UNPOOLED
+        sync: false # Paste your Neon direct/unpooled connection string for DDL migrations
+      - key: GEMINI_API_KEY
+        sync: false # Free Google AI Studio key from https://aistudio.google.com/apikey
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: GEMINI_EMBEDDING_MODEL
+        value: models/gemini-embedding-001
+      - key: OPENAI_API_KEY
+        sync: false # Optional fallback; leave blank to stay $0 on Gemini Free Tier
+      - key: CORS_ORIGINS
+        value: http://localhost:3000
+      - key: AUTO_SEED_DEMO
+        value: "true"
