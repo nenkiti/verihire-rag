@@ -12,8 +12,8 @@
 
 | Resource | Link | Notes |
 | --- | --- | --- |
-| **Live Web App (Vercel Hobby)** | `[Live Vercel App URL]` | Includes **1-Click Recruiter Live Demo** (no signup/upload needed) + Render Cold-Start Wake-Up Banner |
-| **Live FastAPI Swagger Docs (Render Free)** | `[Live FastAPI Swagger Docs URL]/docs` | Interactive OpenAPI 3.1 explorer for ingestion, hybrid search, RAG analysis & evals |
+| **Live Web App (Vercel Hobby)** | `https://verihire-rag.vercel.app` | Includes **1-Click Recruiter Live Demo** (no signup/upload needed) + Render Cold-Start Wake-Up Banner |
+| **Live FastAPI Swagger Docs (Render Free)** | `https://verihire-rag.vercel.app` | Interactive OpenAPI 3.1 explorer for ingestion, hybrid search, RAG analysis & evals |
 | **Interactive Walkthrough (30s GIF)** | `<!-- Replace with docs/demo-walkthrough.gif -->` | *1. Wake-up check → 2. 1-Click Gap Analysis → 3. Click `[R-03]` citation drawer → 4. Inspect Hybrid RRF scores → 5. Compare Fixed-500 vs. Hybrid benchmarks* |
 
 > **Recruiter Tip:** Visit the live URL and click any of the **4 pre-configured 1-Click Demo Scenarios** (including an **Adversarial Missing-Skill Hallucination Test**). The backend idempotently seeds **3 realistic resumes**, **2 job descriptions**, and **historical benchmark runs** on first boot.
